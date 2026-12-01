@@ -1,0 +1,489 @@
+municipio,sector,estrato,servicio,cargofijo,cargoporconsumomenor,cargoporconsumomayor,cargoporconsumo,suspension,reinstalacion,reconexion,corte,year,mes,regla
+Bello,Comercial,Comercial,Acueducto,10923.45,0.0,0.0,5013.48,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Comercial,Comercial,Alcantarillado,6282.41,0.0,0.0,4022.47,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Acueducto,10571.09,0.0,0.0,4851.75,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Alcantarillado,6079.76,0.0,0.0,3892.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3234.5,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2595.14,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,1,Acueducto,2818.96,1293.8,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,1,Alcantarillado,1621.27,1038.06,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,2,Acueducto,4228.43,1940.7,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,2,Alcantarillado,2431.9,1557.08,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,3,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,3,Alcantarillado,3647.85,2335.63,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,4,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,4,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,5,Acueducto,12685.3,5822.1,5822.1,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,5,Alcantarillado,7295.71,4671.25,4671.25,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,6,Acueducto,12685.3,5822.1,5822.1,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,6,Alcantarillado,7295.71,4671.25,4671.25,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,3778.58,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,2377.92,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,3274.77,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,2060.86,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,2519.05,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,1585.28,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,1,Acueducto,3805.59,1360.29,2519.05,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,1,Alcantarillado,3323.6,1299.93,1585.28,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,2,Acueducto,5990.28,2141.19,2519.05,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,2,Alcantarillado,3485.73,1363.34,1585.28,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,3,Acueducto,7047.39,2519.05,2519.05,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,3,Alcantarillado,3891.04,1506.02,1585.28,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,4,Acueducto,7047.39,2519.05,2519.05,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,4,Alcantarillado,4053.17,1585.28,1585.28,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,5,Acueducto,10571.09,3778.58,3778.58,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,5,Alcantarillado,6079.76,2377.92,2377.92,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,6,Acueducto,11275.82,4030.48,4030.48,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,6,Alcantarillado,6485.07,2536.07,2536.07,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,5378.97,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,3892.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,5378.97,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3373.68,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3234.5,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2595.14,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,1,Acueducto,3523.7,1617.25,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,1,Alcantarillado,2026.59,1297.57,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,2,Acueducto,4369.38,2005.39,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,2,Alcantarillado,2431.9,1557.08,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,3,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,3,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,4,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,4,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,5,Acueducto,11487.25,5272.24,5272.24,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,5,Alcantarillado,6079.76,3892.71,3892.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,6,Acueducto,13601.46,6242.59,6242.59,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,6,Alcantarillado,7174.11,4593.4,4593.4,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,4851.75,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,3892.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,4204.85,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3373.68,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3234.5,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2595.14,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,1,Acueducto,2114.22,970.35,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,1,Alcantarillado,1215.95,778.54,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,2,Acueducto,4228.43,1940.7,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,2,Alcantarillado,2431.9,1557.08,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,3,Acueducto,6695.2,3072.78,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,3,Alcantarillado,3850.51,2465.38,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,4,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,4,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,5,Acueducto,11428.19,5336.93,5336.93,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,5,Alcantarillado,6485.07,4152.22,4152.22,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,6,Acueducto,12332.93,5660.38,5660.38,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,6,Alcantarillado,6485.07,4411.74,4411.74,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,4851.75,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,3892.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,4204.85,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3373.68,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3234.5,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2595.14,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,1,Acueducto,2114.22,970.35,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,1,Alcantarillado,1215.95,778.54,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,2,Acueducto,4228.43,1940.7,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,2,Alcantarillado,2431.9,1557.08,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,3,Acueducto,5990.28,2749.33,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,3,Alcantarillado,3445.19,2205.87,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,4,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,4,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,5,Acueducto,10571.09,4851.75,4851.75,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,5,Alcantarillado,6079.76,3892.71,3892.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,6,Acueducto,11275.82,5175.2,5175.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,6,Alcantarillado,6485.07,4152.22,4152.22,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Comercial,Comercial,Acueducto,11275.82,0.0,0.0,5175.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,3892.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Industrial,Industrial,Acueducto,9866.35,0.0,0.0,4528.3,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3373.68,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3234.5,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2595.14,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,1,Acueducto,3876.06,1788.98,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,1,Alcantarillado,2229.24,1427.33,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,2,Acueducto,4580.8,2102.43,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,2,Alcantarillado,2634.56,1686.84,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,3,Acueducto,6695.02,3072.78,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,3,Alcantarillado,3850.51,2465.38,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,4,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,4,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,5,Acueducto,10571.09,4851.75,4851.75,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,5,Alcantarillado,6079.76,3892.71,3892.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,6,Acueducto,11275.82,5175.2,5175.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,6,Alcantarillado,6485.07,4152.22,4152.22,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Comercial,Comercial,Acueducto,10923.45,0.0,0.0,5013.48,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Comercial,Comercial,Alcantarillado,6282.41,0.0,0.0,4022.47,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Industrial,Industrial,Acueducto,10127.1,0.0,0.0,4647.98,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Industrial,Industrial,Alcantarillado,5893.31,0.0,0.0,3773.33,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3234.5,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2595.14,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,1,Acueducto,2114.22,970.35,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,1,Alcantarillado,1215.95,778.54,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,2,Acueducto,4228.43,1940.7,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,2,Alcantarillado,2431.9,1557.08,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,3,Acueducto,6835.47,3137.47,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,3,Alcantarillado,3809.98,2439.43,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,4,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,4,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,5,Acueducto,10571.09,4851.75,4851.75,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,5,Alcantarillado,6079.76,3892.71,3892.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,6,Acueducto,11275.82,5175.2,5175.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,6,Alcantarillado,6485.07,4152.22,4152.22,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,4851.75,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,3892.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,4204.85,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3373.68,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3234.5,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2595.61,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,1,Acueducto,2396.11,1099.73,3342.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,1,Alcantarillado,1378.08,882.35,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,2,Acueducto,4228.43,1940.7,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,2,Alcantarillado,2431.9,1557.08,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,3,Acueducto,5990.28,2749.33,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,3,Alcantarillado,3445.19,2205.87,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,4,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,4,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,5,Acueducto,10571.09,4851.75,4851.75,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,5,Alcantarillado,6079.76,3892.71,3892.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,6,Acueducto,11275.82,5175.2,5175.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,6,Alcantarillado,6485.07,4152.22,4152.22,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Comercial,Comercial,Acueducto,10923.45,0.0,0.0,5013.48,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Comercial,Comercial,Alcantarillado,6282.41,0.0,0.0,4022.47,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Industrial,Industrial,Acueducto,10127.1,0.0,0.0,4647.98,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Industrial,Industrial,Alcantarillado,5893.31,0.0,0.0,3773.33,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3234.5,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2595.14,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,1,Acueducto,2114.22,970.35,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,1,Alcantarillado,1215.95,778.54,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,2,Acueducto,4228.43,1940.7,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,2,Alcantarillado,2431.9,1557.08,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,3,Acueducto,6835.97,3137.47,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,3,Alcantarillado,3809.98,2439.43,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,4,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,4,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,5,Acueducto,10571.09,4851.75,4851.75,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,5,Alcantarillado,6079.76,3892.71,3892.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,6,Acueducto,11275.82,5175.2,5175.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,6,Alcantarillado,6485.07,4152.22,4152.22,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,4851.75,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,3892.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,4204.85,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3373.68,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3234.5,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2595.14,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,1,Acueducto,2114.22,970.35,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,1,Alcantarillado,1215.95,778.54,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,2,Acueducto,4228.43,1940.7,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,2,Alcantarillado,2431.9,1557.08,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,3,Acueducto,5990.28,2749.33,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,3,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,4,Acueducto,7047.39,3234.5,3234.5,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,4,Alcantarillado,4053.17,2595.14,2595.14,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,5,Acueducto,10571.09,4851.75,4851.75,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,5,Alcantarillado,6079.76,3892.71,3892.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,6,Acueducto,11275.82,5175.2,5175.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,6,Alcantarillado,6485.07,4152.22,4152.22,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Comercial,Comercial,Acueducto,10923.45,0.0,0.0,5270.31,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Comercial,Comercial,Alcantarillado,6282.41,0.0,0.0,4153.55,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Acueducto,10571.09,0.0,0.0,5100.3,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Alcantarillado,6079.76,0.0,0.0,4019.57,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3400.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2679.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,1,Acueducto,2818.96,1360.08,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,1,Alcantarillado,1621.27,1071.27,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,2,Acueducto,4228.43,2040.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,2,Alcantarillado,2431.9,1607.83,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,3,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,3,Alcantarillado,3647.85,2411.74,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,4,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,4,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,5,Acueducto,12685.3,6120.36,6120.36,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,5,Alcantarillado,7295.71,4823.48,4823.48,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,6,Acueducto,12685.3,6120.36,6120.36,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Bello,Residencial,6,Alcantarillado,7295.71,4823.48,4823.48,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,3848.24,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,2448.45,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,3335.14,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,2131.99,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,2565.49,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,1632.3,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,1,Acueducto,3805.59,1385.36,2565.49,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,1,Alcantarillado,3323.6,1338.93,1632.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,2,Acueducto,5990.28,2180.67,2565.49,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,2,Alcantarillado,3485.73,1403.78,1632.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,3,Acueducto,7047.39,2519.05,2565.49,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,3,Alcantarillado,3891.04,1550.69,1632.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,4,Acueducto,7047.39,2565.49,2565.49,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,4,Alcantarillado,4053.17,1632.3,1632.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,5,Acueducto,10571.09,3848.24,3778.58,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,5,Alcantarillado,6079.76,2448.45,2377.92,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,6,Acueducto,11275.82,4104.78,4104.78,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Caldas,Residencial,6,Alcantarillado,6485.07,2611.68,2611.68,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,5654.53,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,4019.57,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,5654.53,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3483.62,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3400.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2679.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,1,Acueducto,3523.7,1700.1,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,1,Alcantarillado,2026.59,1339.86,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,2,Acueducto,4369.38,2005.39,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,2,Alcantarillado,2431.9,1607.83,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,3,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,3,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,4,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,4,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,5,Acueducto,11487.25,5542.33,5542.33,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,5,Alcantarillado,6079.76,4019.57,4019.57,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,6,Acueducto,13601.46,6562.39,6562.39,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Copacabana,Residencial,6,Alcantarillado,7174.11,4743.09,4743.09,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,5100.3,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,4019.57,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,4420.26,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3483.62,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3400.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2679.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,1,Acueducto,2114.22,1020.06,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,1,Alcantarillado,1215.95,803.91,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,2,Acueducto,4228.43,2040.12,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,2,Alcantarillado,2431.9,1607.83,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,3,Acueducto,6695.2,3230.19,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,3,Alcantarillado,3850.51,2545.72,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,4,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,4,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,5,Acueducto,11428.19,5610.33,5610.33,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,5,Alcantarillado,6485.07,4287.54,4287.54,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,6,Acueducto,12332.93,5950.35,5950.35,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Envigado,Residencial,6,Alcantarillado,6485.07,4555.51,4555.51,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,5100.3,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,4019.57,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,4220.26,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3483.62,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3400.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2679.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,1,Acueducto,2114.22,1020.06,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,1,Alcantarillado,1215.95,803.91,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,2,Acueducto,4228.43,2040.12,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,2,Alcantarillado,2431.9,1607.83,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,3,Acueducto,5990.28,2890.17,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,3,Alcantarillado,3445.19,2277.75,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,4,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,4,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,5,Acueducto,10571.09,5100.3,5100.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,5,Alcantarillado,6079.76,4019.57,4019.57,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,6,Acueducto,11275.82,5440.32,5440.32,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Girardota,Residencial,6,Alcantarillado,6485.07,4287.54,4287.54,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Comercial,Comercial,Acueducto,11275.82,0.0,0.0,5440.32,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,4019.57,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Industrial,Industrial,Acueducto,9866.35,0.0,0.0,4760.28,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3483.62,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3400.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2679.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,1,Acueducto,3876.06,1870.11,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,1,Alcantarillado,2229.24,1473.84,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,2,Acueducto,4580.8,2210.13,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,2,Alcantarillado,2634.56,1741.81,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,3,Acueducto,6695.02,3230.19,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,3,Alcantarillado,3850.51,2545.72,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,4,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,4,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,5,Acueducto,10571.09,5100.3,5100.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,5,Alcantarillado,6079.76,4019.57,4019.57,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,6,Acueducto,11275.82,5440.32,5440.32,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Itaguí,Residencial,6,Alcantarillado,6485.07,4287.54,4287.54,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Comercial,Comercial,Acueducto,10923.45,0.0,0.0,5270.31,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Comercial,Comercial,Alcantarillado,6282.41,0.0,0.0,4153.55,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Industrial,Industrial,Acueducto,10127.1,0.0,0.0,4760.28,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Industrial,Industrial,Alcantarillado,5893.31,0.0,0.0,3751.59,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3400.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2679.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,1,Acueducto,3523.7,1700.1,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,1,Alcantarillado,2026.59,1339.86,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,2,Acueducto,4228.43,1940.7,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,2,Alcantarillado,2431.9,1607.83,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,3,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,3,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,4,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,4,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,5,Acueducto,10571.09,5100.3,5100.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,5,Alcantarillado,6079.76,4019.57,4019.57,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,6,Acueducto,3523.7,5440.32,5440.32,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+La Estrella,Residencial,6,Alcantarillado,6485.07,4287.54,4287.54,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,5100.3,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,3483.62,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,4240.26,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3483.62,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3400.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2679.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,1,Acueducto,2396.11,1156.07,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,1,Alcantarillado,1378.08,911.1,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,2,Acueducto,4228.43,2040.12,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,2,Alcantarillado,2431.9,1607.83,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,3,Acueducto,5990.28,2890.17,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,3,Alcantarillado,3445.19,2277.75,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,4,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,4,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,5,Acueducto,10571.09,5100.3,5100.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,5,Alcantarillado,6079.76,4019.57,4019.57,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,6,Acueducto,11275.82,5440.32,5440.32,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Medellín,Residencial,6,Alcantarillado,6485.07,4287.54,4287.54,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Comercial,Comercial,Acueducto,10923.45,0.0,0.0,5270.31,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Comercial,Comercial,Alcantarillado,6282.41,0.0,0.0,4153.55,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Industrial,Industrial,Acueducto,10127.1,0.0,0.0,4886.09,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Industrial,Industrial,Alcantarillado,5893.31,0.0,0.0,3896.3,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3400.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2679.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,1,Acueducto,2114.22,1020.06,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,1,Alcantarillado,1215.95,803.91,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,2,Acueducto,4228.43,2040.12,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,2,Alcantarillado,2431.9,1607.83,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,3,Acueducto,6835.97,3298.19,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,3,Alcantarillado,3809.98,2518.93,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,4,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,4,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,5,Acueducto,10571.09,5100.3,5100.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,5,Alcantarillado,6079.76,4019.57,4019.57,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,6,Acueducto,11275.82,5440.32,5440.32,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,6,Alcantarillado,6485.07,4287.54,4287.54,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Comercial,Comercial,Acueducto,10571.09,0.0,0.0,5100.3,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Comercial,Comercial,Alcantarillado,6079.76,0.0,0.0,4019.57,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Industrial,Industrial,Acueducto,9161.61,0.0,0.0,4420.26,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Industrial,Industrial,Alcantarillado,5269.12,0.0,0.0,3483.62,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Oficial y Exenta,Oficial y Exenta,Acueducto,7047.39,0.0,0.0,3400.2,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4053.17,0.0,0.0,2679.71,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,1,Acueducto,2114.22,1020.06,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,1,Alcantarillado,1215.95,803.91,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,2,Acueducto,4228.43,2040.12,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,2,Alcantarillado,2431.9,1607.83,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,3,Acueducto,5990.28,2890.17,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,3,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,4,Acueducto,7047.39,3400.2,3400.2,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,4,Alcantarillado,4053.17,2679.71,2679.71,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,5,Acueducto,10571.09,5100.3,5100.3,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,5,Alcantarillado,6079.76,4019.57,4019.57,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,6,Acueducto,11275.82,5440.32,5440.32,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Rionegro,Residencial,6,Alcantarillado,6485.07,4287.54,4287.54,0.0,12719.36,10902.31,19987.57,21804.62,2021,Octubre,Misma tarifa con valores distintos
+Sabaneta,Residencial,1,Alcantarillado,1377.29,528.2,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Medellín,Residencial,2,Alcantarillado,2759.08,1056.39,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,3,Acueducto,7495.17,1553.66,1775.61,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Residencial,2,Acueducto,5133.82,1228.16,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Residencial,3,Acueducto,8128.55,1944.58,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,5,Acueducto,12848.87,2663.42,2663.42,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,4,Acueducto,8556.37,2046.93,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Residencial,4,Alcantarillado,4598.47,1760.66,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Residencial,1,Acueducto,2566.91,614.08,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,5,Acueducto,12834.56,3070.39,3070.39,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Sabaneta,Residencial,2,Acueducto,5304.95,1269.09,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Sabaneta,Residencial,2,Acueducto,5133.82,1228.16,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Envigado,Comercial,Comercial,Alcantarillado,7127.62,0.0,0.0,2553.54,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Residencial,1,Alcantarillado,1379.54,528.2,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,3,Alcantarillado,4023.66,1540.57,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Copacabana,Residencial,1,Alcantarillado,1377.29,528.2,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Medellín,Residencial,3,Acueducto,7486.82,1791.06,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Residencial,2,Acueducto,5139.55,1065.37,1775.61,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,5,Alcantarillado,6886.44,2640.98,2640.98,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Residencial,3,Acueducto,8137.62,1686.83,1775.61,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Comercial,Comercial,Alcantarillado,6886.44,0.0,0.0,2640.98,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Residencial,1,Alcantarillado,1377.29,528.2,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Industrial,Industrial,Alcantarillado,6897.7,0.0,0.0,2640.98,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Sabaneta,Residencial,6,Alcantarillado,8126.0,3116.36,3116.36,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Medellín,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4590.96,0.0,0.0,1760.66,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Industrial,Industrial,Acueducto,11123.28,0.0,0.0,2308.3,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Copacabana,Residencial,5,Acueducto,13946.88,3336.49,3336.49,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Envigado,Residencial,1,Acueducto,2569.77,532.68,1775.61,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Industrial,Industrial,Alcantarillado,6897.7,0.0,0.0,2213.07,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Industrial,Industrial,Alcantarillado,5978.01,0.0,0.0,2213.07,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Comercial,Comercial,Alcantarillado,6897.7,0.0,0.0,2553.54,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Copacabana,Residencial,1,Alcantarillado,2295.48,880.33,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Envigado,Residencial,2,Alcantarillado,2754.58,1056.39,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Comercial,Comercial,Alcantarillado,7127.62,0.0,0.0,2729.02,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,6,Acueducto,13705.46,2840.98,2840.98,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,1,Acueducto,3422.55,818.77,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Sabaneta,Residencial,5,Acueducto,12834.56,3070.39,3070.39,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Medellín,Residencial,3,Alcantarillado,4017.09,1540.57,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Industrial,Industrial,Acueducto,11123.28,0.0,0.0,2661.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,2,Alcantarillado,2754.58,1056.39,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Sabaneta,Residencial,3,Alcantarillado,4590.96,1760.66,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Sabaneta,Residencial,5,Acueducto,13946.88,3336.49,3336.49,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Envigado,Residencial,2,Alcantarillado,2759.08,1056.39,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Sabaneta,Residencial,3,Acueducto,8299.68,1985.52,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Copacabana,Residencial,1,Acueducto,4278.19,1023.46,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Medellín,Residencial,6,Acueducto,13690.19,3275.08,3275.08,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Residencial,4,Alcantarillado,4590.96,1760.66,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Medellín,Residencial,5,Alcantarillado,6897.7,2640.98,2640.98,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Copacabana,Residencial,1,Acueducto,3422.55,818.77,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Medellín,Industrial,Industrial,Alcantarillado,5968.25,0.0,0.0,2288.85,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Sabaneta,Residencial,1,Acueducto,2566.91,614.08,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Sabaneta,Residencial,6,Alcantarillado,7345.54,2817.05,2817.05,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Copacabana,Residencial,2,Acueducto,5133.82,1228.16,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Medellín,Residencial,1,Acueducto,3426.37,710.25,1775.61,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Sabaneta,Residencial,1,Acueducto,4278.19,1023.46,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Sabaneta,Residencial,1,Alcantarillado,2295.48,880.33,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Sabaneta,Residencial,6,Acueducto,16513.79,3950.57,3950.57,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Sabaneta,Residencial,6,Acueducto,13690.19,3275.08,3275.08,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Copacabana,Residencial,2,Acueducto,5304.95,1269.09,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Copacabana,Residencial,5,Acueducto,15401.47,3684.47,3684.47,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Medellín,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4598.47,0.0,0.0,1702.36,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Oficial y Exenta,Oficial y Exenta,Acueducto,8565.91,0.0,0.0,1719.77,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Envigado,Oficial y Exenta,Oficial y Exenta,Acueducto,8556.37,0.0,0.0,1775.61,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Sabaneta,Residencial,3,Acueducto,8556.37,2046.93,2046.93,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Sabaneta,Residencial,3,Alcantarillado,4315.5,1655.02,1760.66,0.0,10935.89,9374.13,17186.5,18748.25,2018,Abril,Misma tarifa con valores distintos
+Medellín,Residencial,4,Acueducto,8565.91,1775.61,1775.61,0.0,10935.89,9374.13,17186.5,18748.25,2018,Enero,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Acueducto,13267.02,0.0,0.0,3173.1,10935.89,9374.13,17186.5,18748.25,2018,Agosto,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Acueducto,13709.25,0.0,0.0,3278.87,10935.89,9374.13,17186.5,18748.25,2018,Agosto,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Acueducto,13709.25,0.0,0.0,3278.87,10935.89,9374.13,17186.5,18748.25,2018,Septiembre,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Acueducto,13267.02,0.0,0.0,3173.1,10935.89,9374.13,17186.5,18748.25,2018,Septiembre,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Acueducto,13709.25,0.0,0.0,3278.87,10935.89,9374.13,17186.5,18748.25,2018,Octubre,Misma tarifa con valores distintos
+Bello,Industrial,Industrial,Acueducto,13267.02,0.0,0.0,3173.1,10935.89,9374.13,17186.5,18748.25,2018,Octubre,Misma tarifa con valores distintos
+El Retiro,Comercial,Comercial,Acueducto,18292.38,0.0,0.0,6367.56,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Comercial,Comercial,Alcantarillado,10391.88,0.0,0.0,6778.37,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Industrial,Industrial,Acueducto,15853.4,0.0,0.0,5518.55,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Industrial,Industrial,Alcantarillado,9006.3,0.0,0.0,5874.58,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Oficial y Exenta,Oficial y Exenta,Acueducto,12194.92,0.0,0.0,4245.04,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Oficial y Exenta,Oficial y Exenta,Alcantarillado,6927.92,0.0,0.0,4518.91,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,1,Acueducto,3658.48,1273.51,4245.04,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,1,Alcantarillado,2078.38,1355.67,4518.91,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,2,Acueducto,7316.95,2547.02,4245.04,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,2,Alcantarillado,4156.75,2711.35,4518.91,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,3,Acueducto,10365.68,3608.28,4245.04,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,3,Alcantarillado,5888.73,3841.07,4518.91,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,4,Acueducto,12194.92,4245.04,4245.04,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,4,Alcantarillado,6927.92,4518.91,4518.91,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,5,Acueducto,18292.38,6367.56,6367.56,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,5,Alcantarillado,10391.88,6778.37,6778.37,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,6,Acueducto,19511.87,6792.06,6792.06,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,6,Alcantarillado,11084.67,7230.26,7230.26,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Comercial,Comercial,Acueducto,14777.97,0.0,0.0,7475.21,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Comercial,Comercial,Alcantarillado,8503.49,0.0,0.0,5714.78,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Industrial,Industrial,Acueducto,12807.57,0.0,0.0,6478.51,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Industrial,Industrial,Alcantarillado,7369.69,0.0,0.0,4952.81,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Oficial y Exenta,Oficial y Exenta,Acueducto,9851.98,0.0,0.0,4983.47,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Oficial y Exenta,Oficial y Exenta,Alcantarillado,5668.99,0.0,0.0,3809.85,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,1,Acueducto,2955.59,1495.04,4983.47,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,1,Alcantarillado,1700.7,1142.96,3809.85,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,2,Acueducto,5911.19,2990.08,4983.47,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,2,Alcantarillado,3401.39,2285.91,3809.85,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,3,Acueducto,8374.18,4235.95,4983.47,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,3,Alcantarillado,4818.64,3238.37,3809.85,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,4,Acueducto,9851.98,4983.47,4983.47,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,4,Alcantarillado,5668.99,3809.85,3809.85,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,5,Acueducto,14777.97,7475.21,7475.21,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,5,Alcantarillado,8503.49,5714.78,5714.78,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,6,Acueducto,15763.17,7973.55,7973.55,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Retiro,Residencial,6,Alcantarillado,9070.38,6095.76,6095.76,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Misma tarifa con valores distintos
+El Reposo,Comercial,Comercial,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+El Reposo,Industrial,Industrial,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+El Reposo,Oficial y Exenta,Oficial y Exenta,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+El Reposo,Residencial,1,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+El Reposo,Residencial,2,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+El Reposo,Residencial,3,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+El Reposo,Residencial,4,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+El Reposo,Residencial,5,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+El Reposo,Residencial,6,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Belén de Bajirá,Comercial,Comercial,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Belén de Bajirá,Industrial,Industrial,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Belén de Bajirá,Oficial y Exenta,Oficial y Exenta,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Belén de Bajirá,Residencial,1,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Belén de Bajirá,Residencial,2,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Belén de Bajirá,Residencial,3,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Belén de Bajirá,Residencial,4,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Belén de Bajirá,Residencial,5,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Belén de Bajirá,Residencial,6,Alcantarillado,0.0,0.0,0.0,0.0,19929.0,17082.0,31317.0,34164.0,2025,Octubre,Cargo fijo y consumo en cero
+Copacabana,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4598.47,0.0,0.0,,10326.62,8851.87,16229.0,17703.74,2017,Abril,Cargo por consumo vacío
+Copacabana,Oficial y Exenta,Oficial y Exenta,Alcantarillado,4590.96,0.0,0.0,,10935.89,9374.13,17186.5,18748.25,2018,Abril,Cargo por consumo vacío
